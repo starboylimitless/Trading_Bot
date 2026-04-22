@@ -1,0 +1,17 @@
+2026-04-22 13:50:47 | trading_bot.client | DEBUG    | Server time offset: 21338ms
+2026-04-22 13:50:47 | trading_bot.orders | INFO     | Preparing MARKET BUY order: BTCUSDT qty=0.001
+2026-04-22 13:50:47 | trading_bot.client | INFO     | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-22 13:50:48 | trading_bot.client | INFO     | Order placed successfully. Order ID: 13060681106
+2026-04-22 13:50:48 | trading_bot.client | DEBUG    | Full response: {'orderId': 13060681106, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'qvGrGknnTtQxSz6qNiWQ6W', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776846069398}
+2026-04-22 13:50:56 | trading_bot.client | DEBUG    | Server time offset: 21278ms
+2026-04-22 13:50:56 | trading_bot.orders | INFO     | Preparing LIMIT SELL order: ETHUSDT qty=0.01 price=4000.0 tif=GTC
+2026-04-22 13:50:56 | trading_bot.client | INFO     | Placing order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 4000.0, 'timeInForce': 'GTC'}
+2026-04-22 13:50:57 | trading_bot.client | INFO     | Order placed successfully. Order ID: 8658871094
+2026-04-22 13:50:57 | trading_bot.client | DEBUG    | Full response: {'orderId': 8658871094, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'OyAVPGvGxXIR5Ihs3UOf1m', 'price': '4000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776846078284}
+2026-04-22 13:55:15 | trading_bot.client | DEBUG    | Server time offset: 21271ms
+2026-04-22 13:55:15 | trading_bot | ERROR    | Validation error: Quantity must be positive, got: -1.0.
+2026-04-22 13:55:23 | trading_bot.client | DEBUG    | Server time offset: 21328ms
+2026-04-22 13:55:23 | trading_bot.orders | INFO     | Preparing MARKET BUY order: NOTCOIN qty=1.0
+2026-04-22 13:55:23 | trading_bot.client | INFO     | Placing order: {'symbol': 'NOTCOIN', 'side': 'BUY', 'type': 'MARKET', 'quantity': 1.0}
+2026-04-22 13:55:23 | trading_bot.client | ERROR    | API error [-1121]: Invalid symbol. (HTTP 400)
+2026-04-22 13:55:23 | trading_bot | ERROR    | API error: Binance API Error [-1121]: Invalid symbol.
